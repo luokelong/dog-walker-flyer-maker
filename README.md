@@ -6,6 +6,10 @@
 
 Create eye-catching, print-ready neighborhood dog-walking flyers with vertical tear-off contact tabs right in your browser—no design software required. **Dog Walker Flyer Maker** pairs a charming illustrated dog-walking poster layout and bold dog-bone phone banner with customizable copy, selectable 7, 9, or 11 tear-off strips, US Letter and A4 paper sizing, four curated print themes, and razor-sharp 100% vector PDF output.
 
+Visit [https://printreadytool.com/tools/dog-walker-flyer-maker](https://printreadytool.com/tools/dog-walker-flyer-maker) to try out online tool.
+
+![Dog Walker Flyer Maker](https://static.printreadytool.com/tool-preview/1798360522431-a5elpx.png)
+
 ## Key Features
 
 - **100% Vector Poster & Illustration Output** — Every path in the walking illustration, dog-bone contact banner, stacked display headline, and dotted tear-off cut line exports as pure scalable vectors for crisp home or copy-shop printing at any DPI.
@@ -20,21 +24,21 @@ Create eye-catching, print-ready neighborhood dog-walking flyers with vertical t
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp monochrome black-and-white outline illustration, outlined dog-bone banner, and high-contrast typography | Everyday home printing, black-and-white copiers, and brightly colored paper stock |
-| **Warm Terracotta** | Pro | Warm cream paper, soft peach backdrop panel, vivid vermilion & coral headline, taupe bone banner, and warm flat illustration | Neighborhood coffee shops, pet boutiques, and high-visibility community boards |
-| **Park Sage** | Pro | Soft mist-cream paper, pale sage backdrop, deep forest & meadow headline, warm ochre-sand bone banner | Dog park kiosks, apartment mailrooms, and outdoor neighborhood bulletin boards |
-| **Classic Navy** | Pro | Clean white sheet, powder-slate backdrop, classic navy serif headline, and warm brass-gold bone banner | Vet clinics, condo lobbies, and established local pet-care services |
+| Theme               | Tier | Visual Style                                                                                                                 | Best For                                                                          |
+| ------------------- | ---- | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| **Ink Saver**       | Free | Crisp monochrome black-and-white outline illustration, outlined dog-bone banner, and high-contrast typography                | Everyday home printing, black-and-white copiers, and brightly colored paper stock |
+| **Warm Terracotta** | Pro  | Warm cream paper, soft peach backdrop panel, vivid vermilion & coral headline, taupe bone banner, and warm flat illustration | Neighborhood coffee shops, pet boutiques, and high-visibility community boards    |
+| **Park Sage**       | Pro  | Soft mist-cream paper, pale sage backdrop, deep forest & meadow headline, warm ochre-sand bone banner                        | Dog park kiosks, apartment mailrooms, and outdoor neighborhood bulletin boards    |
+| **Classic Navy**    | Pro  | Clean white sheet, powder-slate backdrop, classic navy serif headline, and warm brass-gold bone banner                       | Vet clinics, condo lobbies, and established local pet-care services               |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier exports using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` credit neatly tucked above the tear-off tabs; Pro members and Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -53,21 +57,27 @@ Create eye-catching, print-ready neighborhood dog-walking flyers with vertical t
 ## Frequently Asked Questions
 
 ### Why is a vector PDF better than an image for tear-off flyers?
+
 Small rotated text on vertical tear-off strips can look blurry when printed from a PNG or screenshot. A 100% vector PDF keeps every character, dotted cut line, and illustration curve mathematically crisp at any printer resolution.
 
 ### Can I remove the rates & area line for a more minimal poster?
+
 Yes. Simply clear the **Rates & Area Line** input field—the layout automatically re-centers your description above the dog-bone phone banner with balanced spacing.
 
 ### How many tear-off tabs should I choose?
+
 Choose **9 Tabs** for balanced strip width and quantity (great for most bulletin boards), **7 Tabs** for wider strips with larger contact text, or **11 Tabs** for high-traffic dog parks and coffee shops.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch between **Warm Terracotta**, **Park Sage**, and **Classic Navy** and preview your customized text live at any zoom level before deciding to download with Pro access, or switch back to **Ink Saver** for a free export.
 
 ### Does the printed flyer include a watermark?
+
 Free-tier downloads using the free **Ink Saver** theme include a small, non-intrusive `PrintReadyTool.com` credit centered quietly above the tear-off tabs. Pro members and all Pro themes export with zero watermark.
 
 ### What paper weight works best for tear-off flyers?
+
 Standard **24–32 lb (90–120 gsm) matte paper** works best—thick enough to hang neatly outdoors or on a corkboard, yet light enough for passersby to tear off a contact strip smoothly without ripping the main flyer. With **Ink Saver**, printing on pastel or bright colored copy paper is a great low-cost way to stand out.
 
 ## Keywords
