@@ -1,0 +1,8 @@
+{
+  "name": "Dog Walker Flyer Maker",
+  "description": "Customize headlines, service info, tear-off tabs & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
